@@ -259,9 +259,9 @@ The framework provides a principled basis for training data selection that goes 
 
 **Knowledge graph alignment** — structured relational knowledge used to ground language embeddings. Related in spirit but representing facts about the world rather than operational reasoning processes.
 
-### 7.2 What Does Not Exist
+### 7.2 Things I'm Proposing
 
-No prior work has:
+I could not find examples of research that:
 
 - Treated the full semantic gradient from business requirements through operational code as a unified geometric object
 - Used the distributional variance of unstructured tutorial explanation as a signal for canonical position confidence rather than noise to be cleaned
